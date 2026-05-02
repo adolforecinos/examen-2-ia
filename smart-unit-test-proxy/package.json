@@ -1,0 +1,30 @@
+{
+  "name": "smart-unit-test-proxy",
+  "version": "1.0.0",
+  "description": "Proxy inteligente entre cliente JSON y un motor LLM para generar pruebas unitarias.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "llm",
+    "unit-testing",
+    "proxy",
+    "dop",
+    "express"
+  ],
+  "author": "Luis Yordy Cifuentes Carrillo",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {}
+}
